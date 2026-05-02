@@ -1,0 +1,539 @@
+﻿  Block.cpp
+  credit.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  DDT.cpp
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'credit.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\credit.cpp(21,55): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\credit.cpp(29,61): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\credit.cpp(37,61): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'DDT.cpp')
+  
+  gameTextures.cpp
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\GameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'gameTextures.cpp')
+  
+  howtoplay.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'howtoplay.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(76,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(76,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(78,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(78,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(81,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(81,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(83,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(83,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(86,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(86,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(88,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\howtoplay.cpp(88,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  InteractiveObjects.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'InteractiveObjects.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,36): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,36): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,36): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,36): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,36): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,28): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,28): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,28): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,28): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(9,28): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,36): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,36): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,36): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,36): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,36): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,28): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,28): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,28): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,28): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(41,28): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,36): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,36): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,36): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,36): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,36): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,28): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,28): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,28): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,28): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\InteractiveObjects.cpp(77,28): warning C4244:         ]
+  levelMenu.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levelMenu.cpp')
+  
+  levels.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'levels.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,53): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,53): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,53): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,45): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,45): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,45): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,45): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(76,45): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(85,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(85,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(90,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(90,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,53): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,53): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,53): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,45): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,45): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,45): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,45): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(153,45): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(191,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(191,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(195,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(195,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(199,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(199,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(203,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(203,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,53): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,53): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,53): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,45): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,45): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,45): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,45): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(274,45): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(296,29): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(296,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(301,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(301,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(306,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(306,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(310,28): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(310,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(314,29): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(314,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(318,29): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(318,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(322,29): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(322,23): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:         and
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,73): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:         and
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:             T=float
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(770,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,82): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,82): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,82): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,82): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,82): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,52): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,52): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,52): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,52): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(784,52): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,78): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,78): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,78): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,78): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,78): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,52): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,52): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,52): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,52): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(794,52): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,87): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,87): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,87): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,87): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,87): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,57): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,57): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,57): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,57): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(805,57): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,79): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,79): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,79): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,79): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,79): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,53): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,53): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,53): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(815,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,84): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,84): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,84): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,84): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,84): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,54): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,54): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,54): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,54): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(826,54): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,91): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,91): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,91): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,91): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,91): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,57): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,57): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,57): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,57): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(836,57): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,88): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,88): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,88): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,88): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,88): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,53): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,53): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,53): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,53): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(841,53): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(842,26): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(842,21): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,93): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,93): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,93): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,93): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,93): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,58): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,58): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,58): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,58): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(846,58): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,92): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,92): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,92): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,92): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,92): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,58): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,58): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,58): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,58): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(856,58): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,90): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,90): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,90): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,90): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,90): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,55): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,55): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,55): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,55): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(867,55): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,98): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,98): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,98): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,98): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,98): warning C4244:         ]
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,63): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,63): warning C4244:         with
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,63): warning C4244:         [
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,63): warning C4244:             T=unsigned int
+D:\VS Studio\DDT\DDT\DDT\levels.cpp(879,63): warning C4244:         ]
+  Menu.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Menu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\Menu.cpp(17,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\VS Studio\DDT\DDT\DDT\Menu.cpp(18,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  playerMovement.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'playerMovement.cpp')
+  
+  pushableBlock.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'pushableBlock.cpp')
+  
+  dangers.cpp
+  SettingMenu.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SettingMenu.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\SettingMenu.cpp(9,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  vacham.cpp
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(50,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(51,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(52,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(53,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(54,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(55,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(56,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\gameTextures.h(57,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'vacham.cpp')
+  
+D:\VS Studio\DDT\DDT\DDT\vacham.cpp(12,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  DDT.vcxproj -> D:\VS Studio\DDT\DDT\x64\Debug\DDT.exe
